@@ -37,18 +37,38 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int sable_thicket();
-extern "C" void lucid_beacon();
-extern "C" void noble_compass();
-extern "C" void still_spruce();
+extern "C" void misty_orbit();
+extern "C" void lucid_summit();
 
 int main() {
     is_prime();
     gcd_triple();
     swap_values();
     is_palindrome();
-    lucid_beacon();
-    noble_compass();
-    still_spruce();
+    count_multiples();
+    vector_max();
+    misty_orbit();
+    lucid_summit();
     return sable_thicket();
 }
